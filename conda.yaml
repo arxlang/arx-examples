@@ -1,0 +1,14 @@
+name: arx-examples
+channels:
+  - nodefaults
+  - conda-forge
+
+dependencies:
+  - python=3.14
+  - jupyterlab
+  - clang 14.*
+  - pip
+  - pip:
+      - arxlang
+      - arxlang-jupyter-kernel
+      - douki
