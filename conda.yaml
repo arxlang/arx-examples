@@ -7,9 +7,11 @@ dependencies:
   - python=3.14
   - jupyterlab
   - clang 14.*
+  - pixi
   - pip
   - pip:
       - arxlang
       - arxlang-jupyter-kernel
+      - arxpm
       - douki
       - quarto-cli
