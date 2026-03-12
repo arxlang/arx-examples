@@ -12,3 +12,4 @@ dependencies:
       - arxlang
       - arxlang-jupyter-kernel
       - douki
+      - quarto-cli
